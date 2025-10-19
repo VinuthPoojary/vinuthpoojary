@@ -18,11 +18,11 @@
 
 ### 👨‍💻 **The Developer**
 
-Hey there! I'm **[Your Name]**, a passionate **Full Stack Developer** who turns coffee into code and ideas into reality. I love crafting elegant solutions to complex problems and building applications that make a difference.
+Hey there! I'm **Vinuth M Poojary**, a passionate **Full Stack Developer** who turns coffee into code and ideas into reality. I love crafting elegant solutions to complex problems and building applications that make a difference.
 
 ```javascript
 const developer = {
-  name: "Your Name",
+  name: "Vinuth M Poojary",
   title: "Full Stack Developer",
   location: "🌍 Earth",
   languages: ["JavaScript", "Python", "TypeScript"],
